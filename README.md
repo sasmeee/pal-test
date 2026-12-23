@@ -1,13 +1,11 @@
-# Ginger sizes
+# Hi, I'm Sasmitha 👋
 
-## 100
+I build web apps and small fun things.
 
-<img src="./ginger-100.svg" width="100%" />
+<img src="./ginger-75.svg" width="100%" />
 
-## 80
+## What I use
 
-<img src="./ginger-80.svg" width="100%" />
-
-## 65
-
-<img src="./ginger-65.svg" width="100%" />
+- TypeScript
+- Next.js
+- Tailwind CSS
