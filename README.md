@@ -2,10 +2,16 @@
 
 I build web apps and small fun things.
 
-<img src="./ginger-75.svg" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=ginger" width="100%" />
 
-## What I use
+## Tux on dark
 
-- TypeScript
-- Next.js
-- Tailwind CSS
+<img src="https://readme-pals-app.vercel.app/api?pal=tux&bg=dark" width="100%" />
+
+## Vanilla on mint, no line
+
+<img src="https://readme-pals-app.vercel.app/api?pal=vanilla&bg=mint&line=off" width="100%" />
+
+## Smokey on own colour
+
+<img src="https://readme-pals-app.vercel.app/api?pal=smokey&bg=ffd6e0" width="100%" />
