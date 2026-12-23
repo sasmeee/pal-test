@@ -1,9 +1,13 @@
-# Pal test
+# Ginger sizes
 
-## File in repo
+## 100
 
-<img src="./ginger-small.svg" width="100%" />
+<img src="./ginger-100.svg" width="100%" />
 
-## File from another site
+## 80
 
-<img src="https://cdn.jsdelivr.net/gh/sasmeee/pal-test@15a2c182c4388aadb04019dcbabbfe01ff2ccee0/ginger.svg" width="100%" />
+<img src="./ginger-80.svg" width="100%" />
+
+## 65
+
+<img src="./ginger-65.svg" width="100%" />
