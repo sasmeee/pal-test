@@ -15,3 +15,10 @@ I build web apps and small fun things.
 ## Smokey on own colour
 
 <img src="https://readme-pals-app.vercel.app/api?pal=smokey&bg=ffd6e0" width="100%" />
+
+## New pals
+
+<img src="./new/ginger.svg" width="100%" />
+<img src="./new/biscuit.svg" width="100%" />
+<img src="./new/pebble.svg" width="100%" />
+<img src="./new/spark.svg" width="100%" />
