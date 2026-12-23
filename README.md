@@ -18,7 +18,14 @@ I build web apps and small fun things.
 
 ## New pals
 
-<img src="./new/ginger.svg" width="100%" />
-<img src="./new/biscuit.svg" width="100%" />
-<img src="./new/pebble.svg" width="100%" />
-<img src="./new/spark.svg" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=ginger" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=biscuit" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=pebble" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=spark" width="100%" />
+
+## Options
+
+<img src="https://readme-pals-app.vercel.app/api?pal=spark&bg=mint" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=pebble&bg=sky&line=off" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=biscuit&bg=dark" width="100%" />
+<img src="https://readme-pals-app.vercel.app/api?pal=tux&line=off" width="100%" />
